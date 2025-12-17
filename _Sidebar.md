@@ -11,7 +11,6 @@
 
 ### 🗂️ Project Info
 - [[Versioning & Changelog]]
-- [[Roadmap]]
 
 ### ⚖️ Legal
 - [[License & Disclaimer]]
