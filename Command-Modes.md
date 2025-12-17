@@ -105,6 +105,3 @@ As the project evolves, additional modes can be introduced without redesigning t
 
 The mode system is actively evolving.  
 Behavior, naming, and internal logic may change as the application progresses beyond its development phase.
-
-For concrete command usage, refer to the **Command Reference** page.  
-For future plans, see the **Roadmap**.
