@@ -6,7 +6,6 @@
 - [[Architecture Overview]]
 
 ### 🧭 Usage
-- [[Command Reference]]
 - [[Command Modes]]
 - [[File System & Database]]
 
