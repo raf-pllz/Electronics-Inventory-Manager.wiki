@@ -10,6 +10,6 @@ This wiki provides detailed documentation for:
 - Internal architecture
 - Versioning and licensing
 
-The project is currently in active development (`v1.3Dev`) and serves as a foundation for a future full-featured electronics inventory management system.
+The project is currently in active development (`v1.4Dev`) and serves as a foundation for a future full-featured electronics inventory management system.
 
 ---
