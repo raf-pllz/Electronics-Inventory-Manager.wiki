@@ -11,11 +11,11 @@ No external dependencies are required.
 
 ## Installation
 
+(First, I recommend to /cd to a specific folder in order to install the script so it doesn't install in your root folder)
+
 1. Clone the repository:
    ```bash
    git clone https://github.com/raf-pllz/Electronics-Inventory-Manager.git
-
-(I recommend to /cd to a specific folder in order to install the script so it doesn't install in your root folder)
 
 2. Navigate to the project directory:
    ```bash
