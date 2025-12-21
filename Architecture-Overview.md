@@ -1,176 +1,112 @@
-# Command Reference
+# Commands Reference
 
-This page documents all commands currently available in **Creative Tools – Electronics Inventory Manager** as of the current development version.
+This document describes all available commands in **Creative Tools – Electronics Inventory Manager**, grouped by the context (mode) in which they are used.
 
 ---
 
 ## Global Commands
 
-These commands are available at all times, regardless of the current mode.
+These commands are available at almost any time, regardless of the current mode.
 
-### `/help`
+- `/help`  
+  Displays the most important and frequently used commands.
 
-```
-/help
-```
+- `/about`  
+  Displays information about the software, including version, release date, author, and repository links.
 
-Displays a concise list of the most important and frequently used commands.
+- `/commands`  
+  Displays the complete list of available commands using a paginated view.
 
----
-
-### `/about`
-
-```
-/about
-```
-
-Displays information about the software, including:
-- Application name
-- Current version
-- Release date
-- Author details
+- `/quit`  
+  Quits and closes the application.
 
 ---
 
-### `/commands`
+## Commands Mode (`/commands`)
 
-```
-/commands
-```
+When inside **Commands Mode**, the following navigation commands are available:
 
-Displays the full list of available commands in a paginated format.  
-This command switches the application into **Commands Display Mode**.
+- `/next`  
+  Moves to the next page of the commands list.
 
-While in this mode, additional navigation commands become available.
+- `/prev`  
+  Moves to the previous page of the commands list.
 
----
+- `/exit`  
+  Exits Commands Mode and returns to the previous context.
 
-### `/quit`
+### Command Help Shortcut
 
-```
-/quit
-```
-
-Immediately terminates the application and closes the terminal session.
+- `/ANYCOMMAND`  
+  Typing any command name while in Commands Mode displays usage help for that specific command.
 
 ---
 
-## Commands Display Mode
+## Open Mode (`/open`)
 
-Activated by:
+Used to open an existing inventory file from the vault directory.
 
-```
-/commands
-```
+- `/open`  
+  Enters Open Mode and prompts for a `.json` file name.
 
-This mode allows the user to browse all available commands page by page.
-
-### Mode-Specific Commands
-
-#### `/ANYCOMMAND`
-
-```
-/ANYCOMMAND
-```
-
-Typing any valid command name while in Commands Display Mode will display usage information and contextual help for that specific command.
+- `/exit`  
+  Exits Open Mode without opening a file.
 
 ---
 
-#### `/exit`
+## Create Mode (`/create`)
 
-```
-/exit
-```
+Used to create a new inventory file in the vault directory.
 
-Exits Commands Display Mode and returns the user to the main command prompt.
+- `/create`  
+  Enters Create Mode and prompts for a new `.json` file name.
 
----
-
-## Open Mode
-
-Activated by:
-
-```
-/open
-```
-
-### Description
-
-Opens an existing `.json` file from the **Vault Directory** for reading or processing.
-
-This command switches the application into **Open Mode**.
+- `/exit`  
+  Exits Create Mode without creating a file.
 
 ---
 
-### Mode-Specific Commands
+## Purge Mode (`/purge`)
 
-#### `/exit`
+Used to permanently delete an inventory file from the vault directory.
 
-```
-/exit
-```
+- `/purge`  
+  Enters Purge Mode and prompts for the file to delete.
 
-Exits Open Mode and returns to the main command prompt.
-
----
-
-## Create Mode
-
-Activated by:
-
-```
-/create
-```
-
-### Description
-
-Creates a new `.json` file inside the **Vault Directory**.  
-This mode is intended for initializing new inventory datasets.
+- `/exit`  
+  Cancels the purge operation and exits Purge Mode.
 
 ---
 
-### Mode-Specific Commands
+## File Mode (Inside an Opened File)
 
-#### `/exit`
+When a `.json` inventory file is open, additional file-specific commands become available.
 
-```
-/exit
-```
+- `/add`  
+  Adds a new object (component) to the currently opened inventory file.
 
-Exits Create Mode and returns to the main command prompt.
+- `/remove`  
+  Removes an object from the current file.  
+  Supports deletion by:
+  - ID
+  - Name
 
----
+- `/commands`  
+  Displays the full command list while remaining inside File Mode.
 
-## Purge Mode
+- `/exit`  
+  Exits the current sub-mode (add/remove/commands) and returns to File Mode.
 
-Activated by:
+### Contextual Help
 
-```
-/purge
-```
-
-### Description
-
-Permanently removes a `.json` file from the **Vault Directory**.  
-This operation is destructive and should be used with caution.
-
----
-
-### Mode-Specific Commands
-
-#### `/exit`
-
-```
-/exit
-```
-
-Exits Purge Mode and returns to the main command prompt.
+- `/ANYCOMMAND`  
+  Typing any command while in File Mode displays help information relevant to that command.
 
 ---
 
 ## Notes
 
-- Mode-specific commands are **only valid inside their respective modes**
-- Attempting to use invalid commands will trigger a warning message
-- Command behavior may evolve as the project progresses beyond development status
+- Commands are **context-aware**. Not all commands are available in every mode.
+- `/exit` behavior depends on the current mode and always exits **one level up**.
+
+---
