@@ -1,6 +1,6 @@
 ## License
 
-Copyright (c) 2025 Rafail Palalakis
+Copyright (c) 2026 Rafail Palalakis
 
 All rights reserved.
 
