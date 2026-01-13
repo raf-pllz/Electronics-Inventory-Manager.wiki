@@ -4,7 +4,7 @@ This page explains how to install and run the Electronics Inventory Manager for 
 
 ## Requirements
 
-- Python 3.x
+- Python 3.13.5
 - A terminal with ANSI escape sequence support
 
 No external dependencies are required.
