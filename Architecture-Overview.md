@@ -91,6 +91,12 @@ When a `.json` inventory file is open, additional file-specific commands become 
   - ID
   - Name
 
+- `/view`  
+  Views an item from the current file.  
+  Supports search by:
+  - ID
+  - Name
+
 - `/commands`  
   Displays the full command list while remaining inside File Mode.
 
