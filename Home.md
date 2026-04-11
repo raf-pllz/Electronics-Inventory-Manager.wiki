@@ -10,7 +10,7 @@ This wiki provides detailed documentation for:
 - Internal architecture
 - Versioning and licensing
 
-The project is currently in active development (`v1.6 Dev`) and serves as a foundation for a future full-featured electronics inventory management system.
+The project is currently in stand-by (not active but frequent development, meaning the project is not abandoned, but not worked on frequently) development (`v1.6 Dev`) and serves as a foundation for a future full-featured electronics inventory management system.
 
 Version (`v1.7 Dev`) will be the last version of the Major Release 1 Series. Don't expect any updates apart from security ones.
 
