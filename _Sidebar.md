@@ -14,3 +14,6 @@
 
 ### ⚖️ Legal
 - [[License & Disclaimer]]
+
+### ⚡ Hardware solutions
+- [[Arduino & Hardware Solutions]]
